@@ -1,26 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ink:         #0E1A10;
+  --color-green:       #1C6E3A;
+  --color-green-mid:   #208040;
+  --color-accent:      #5dd48a;
+  --color-gold:        #D4960A;
+  --color-gold-pale:   #FDF6E3;
+  --color-cream:       #FAFAF7;
+  --color-cream-2:     #F3F2EE;
+  --color-green-pale:  #EFF6F2;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+* { box-sizing: border-box; }
+html, body { height: 100%; }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #0E1A10;
+  color: #FAFAF7;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* app pages (dashboard, registra, pacchi) override the body color */
+.app-page {
+  background: #FAFAF7;
+  color: #0E1A10;
 }
